@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Rock & Eats - Reservaciones</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo-link">
+                <div class="logo"><h1>Rock &<span>Eats</span></h1></div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="menu.html">Menú</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="eventos.html">Eventos</a></li>
+                <li><a href="contacto.html" class="active">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2 class="section-title">Asegura tu Lugar</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Contacto e Información</h3>
+                <p>No te quedes fuera de los mejores eventos de la ciudad. Reserva tu mesa con anticipación, especialmente para las noches de concierto de fin de semana.</p>
+                <p><strong>Ubicación:</strong> Av. Manuel Gómez Morín #123, Ciudad Juárez, Chih.</p>
+                <p><strong>Teléfono:</strong> (656) 123-4567</p>
+                <p><strong>Horarios:</strong> Mar - Dom: 1:00 PM - 2:00 AM</p>
+            </div>
+            
+            <form action="#" method="POST" onsubmit="alert('¡Reservación registrada con éxito! Te esperamos.'); return false;">
+                <div class="form-group">
+                    <label for="nombre">Nombre del Titular:</label>
+                    <input type="text" id="nombre" required placeholder="Ej. Juan Pérez">
+                </div>
+                <div class="form-group">
+                    <label for="personas">Número de Asistentes:</label>
+                    <select id="personas">
+                        <option value="2">2 Personas (Mesa estándar)</option>
+                        <option value="4">4 Personas (Mesa familiar)</option>
+                        <option value="6">6 o más (Zona Lounge frente al escenario)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="notas">Peticiones Especiales (Cumpleaños, alergias):</label>
+                    <textarea id="notas" rows="4" placeholder="Escribe aquí si celebras algo..."></textarea>
+                </div>
+                <button type="submit">Confirmar Reservación</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="logo"><h1>Rock &<span>Eats</span></h1></div>
+                <p style="margin-top: 15px;">El templo de la música y el sabor.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Navegación</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="menu.html">Menú</a></li>
+                    <li><a href="galeria.html">Galería</a></li>
+                    <li><a href="eventos.html">Eventos</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contacto</h4>
+                <p>Av. Manuel Gómez Morín #123</p>
+                <p>Ciudad Juárez, Chih.</p>
+                <p>Tel: (656) 123-4567</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Rock & Eats Restaurante Temático. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
